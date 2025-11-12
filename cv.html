@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Corel CHOUAMOU TOUKO</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 10px 50px rgba(0,0,0,0.2);
+            display: grid;
+            grid-template-columns: 300px 1fr;
+        }
+
+        .sidebar {
+            background: linear-gradient(180deg, #2c3e50 0%, #34495e 100%);
+            color: white;
+            padding: 40px 30px;
+        }
+
+        .main-content {
+            padding: 40px;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .contact-info {
+            margin-bottom: 30px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+            font-size: 13px;
+        }
+
+        .contact-item::before {
+            content: "▸";
+            margin-right: 10px;
+            color: #3498db;
+        }
+
+        .section {
+            margin-bottom: 35px;
+        }
+
+        .section-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #3498db;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .sidebar .section-title {
+            color: #3498db;
+            border-bottom-color: #3498db;
+        }
+
+        .main-content .section-title {
+            color: #2c3e50;
+        }
+
+        .skill-item {
+            margin-bottom: 12px;
+            font-size: 14px;
+        }
+
+        .skill-item strong {
+            color: #3498db;
+            display: block;
+            margin-bottom: 3px;
+        }
+
+        .language-item {
+            margin-bottom: 15px;
+        }
+
+        .language-name {
+            font-weight: bold;
+            font-size: 15px;
+            margin-bottom: 5px;
+        }
+
+        .language-level {
+            font-size: 13px;
+            color: #bdc3c7;
+            margin-left: 5px;
+        }
+
+        .quality-list, .interest-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .tag {
+            background: rgba(52, 152, 219, 0.2);
+            padding: 6px 12px;
+            border-radius: 15px;
+            font-size: 13px;
+        }
+
+        .experience-item, .formation-item {
+            margin-bottom: 25px;
+            padding-left: 20px;
+            border-left: 3px solid #3498db;
+        }
+
+        .experience-title, .formation-title {
+            font-weight: bold;
+            font-size: 16px;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+
+        .experience-company, .formation-school {
+            color: #7f8c8d;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .experience-date, .formation-date {
+            color: #95a5a6;
+            font-size: 13px;
+            font-style: italic;
+            margin-bottom: 8px;
+        }
+
+        .experience-description {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #555;
+        }
+
+        .project-item {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            border-left: 4px solid #3498db;
+        }
+
+        .project-title {
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 8px;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <div class="header">
+                <h1>Corel<br>CHOUAMOU<br>TOUKO</h1>
+            </div>
+
+            <div class="contact-info">
+                <div class="contact-item">📧 touko274@gmail.com</div>
+                <div class="contact-item">📱 06 16 77 25 64</div>
+                <div class="contact-item">📍 Angers</div>
+                <div class="contact-item">🎂 18/08/2001</div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Langues</h2>
+                <div class="language-item">
+                    <div class="language-name">Français</div>
+                </div>
+                <div class="language-item">
+                    <div class="language-name">Anglais</div>
+                    <div class="language-level">› TOEFL PBT : 620/677</div>
+                </div>
+                <div class="language-item">
+                    <div class="language-name">Allemand</div>
+                    <div class="language-level">› Goethe-Zertifikat B1</div>
+                </div>
+                <div class="language-item">
+                    <div class="language-name">Slovaque</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Compétences Informatiques</h2>
+                <div class="skill-item">
+                    <strong>Programmation</strong>
+                    HTML, CSS, JavaScript, Java, Python
+                </div>
+                <div class="skill-item">
+                    <strong>Outils</strong>
+                    Cisco, Matlab, Oracle, SQL
+                </div>
+                <div class="skill-item">
+                    <strong>Bureautique</strong>
+                    Suite Office (Word, Excel, PowerPoint)
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Qualités</h2>
+                <div class="quality-list">
+                    <span class="tag">Sociable</span>
+                    <span class="tag">Créatif</span>
+                    <span class="tag">Travailleur</span>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Centres d'intérêt</h2>
+                <div class="interest-list">
+                    <span class="tag">⚽ Football</span>
+                    <span class="tag">📚 Lecture</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="section">
+                <h2 class="section-title">Diplômes et Formations</h2>
+                
+                <div class="formation-item">
+                    <div class="formation-title">Semestre à l'étranger</div>
+                    <div class="formation-school">Université de Zilina, Slovaquie</div>
+                    <div class="formation-date">De février 2025 à juin 2025</div>
+                </div>
+
+                <div class="formation-item">
+                    <div class="formation-title">Cycle ingénieur</div>
+                    <div class="formation-school">ESAIP, Angers</div>
+                    <div class="formation-date">Depuis septembre 2024</div>
+                </div>
+
+                <div class="formation-item">
+                    <div class="formation-title">Classe préparatoire ingénieur informatique</div>
+                    <div class="formation-school">IUC (Institut Universitaire de la Côte), Douala, Cameroun</div>
+                    <div class="formation-date">Depuis septembre 2022</div>
+                </div>
+
+                <div class="formation-item">
+                    <div class="formation-title">Formation TOEFL</div>
+                    <div class="formation-school">Global Service and Travel, Douala, Cameroun</div>
+                    <div class="formation-date">De septembre 2020 à juin 2021</div>
+                </div>
+
+                <div class="formation-item">
+                    <div class="formation-title">Formation MAT</div>
+                    <div class="formation-school">MAT Institut, Douala, Cameroun</div>
+                    <div class="formation-date">D'octobre 2021 à juillet 2022</div>
+                </div>
+
+                <div class="formation-item">
+                    <div class="formation-title">Baccalauréat scientifique D</div>
+                    <div class="formation-school">Collège Moderne Bilingue des Lauréats, Douala, Cameroun</div>
+                    <div class="formation-date">De septembre 2019 à juillet 2020</div>
+                </div>
+
+                <div class="formation-item">
+                    <div class="formation-title">Probatoire scientifique D</div>
+                    <div class="formation-school">Collège Moderne Bilingue des Lauréats, Douala, Cameroun</div>
+                    <div class="formation-date">De septembre 2018 à juillet 2019</div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Projets Informatiques</h2>
+                
+                <div class="project-item">
+                    <div class="project-title">Application de gestion de restauration</div>
+                    <div class="experience-description">
+                        Conception et réalisation d'une application de gestion de restauration en HTML, CSS et JavaScript
+                    </div>
+                </div>
+
+                <div class="project-item">
+                    <div class="project-title">Base de données de gestion de pharmacie</div>
+                    <div class="experience-description">
+                        Conception et réalisation d'une base de données de gestion de médicaments dans une pharmacie
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">Expériences Professionnelles</h2>
+                
+                <div class="experience-item">
+                    <div class="experience-title">Bénévolat - Association COP1</div>
+                    <div class="experience-company">Association de distribution alimentaire</div>
+                    <div class="experience-description">
+                        Participation à des actions de distribution alimentaire
+                    </div>
+                </div>
+
+                <div class="experience-item">
+                    <div class="experience-title">Préparateur de commande</div>
+                    <div class="experience-company">Kriss Shopping, Cameroun</div>
+                    <div class="experience-description">
+                        Préparation de commandes dans une boutique de vente de chaussures
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
